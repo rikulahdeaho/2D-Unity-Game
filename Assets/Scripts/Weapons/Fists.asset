@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc05919db08cde4dbb167adf4bad42b, type: 3}
+  m_Name: Fists
+  m_EditorClassIdentifier: 
+  curWeaponSpr: {fileID: 21300000, guid: 2862a5eb25d1b96458dec498f6b4298c, type: 3}
+  bulletPrefab: {fileID: 0}
+  fireRate: 5
+  damage: 8
+  range: 1
+  magSize: 0
+  spread: 0
+  type: Melee
+  prefab: {fileID: 0}
+  speed: 0
+  reloadTime: 3
+  speedReduction: 0
+  ammotype: 0
+  animationsOverride: {fileID: 22100000, guid: cef4f99cd02df98418d5d3b04c3fc65b, type: 2}

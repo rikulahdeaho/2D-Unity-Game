@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc05919db08cde4dbb167adf4bad42b, type: 3}
+  m_Name: Basic Weapon
+  m_EditorClassIdentifier: 
+  curWeaponSpr: {fileID: 21300000, guid: 2921d6d4023dd3c489d078f3070297ac, type: 3}
+  bulletPrefab: {fileID: 6853011759292180452, guid: c08e5dbca683d79419508bebc696292e,
+    type: 3}
+  fireRate: 3
+  damage: 50
+  range: 0
+  magSize: 5
+  spread: 10
+  type: Gun
+  prefab: {fileID: 0}
+  speed: 40

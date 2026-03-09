@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc05919db08cde4dbb167adf4bad42b, type: 3}
+  m_Name: BaseBallBat
+  m_EditorClassIdentifier: 
+  curWeaponSpr: {fileID: 21300000, guid: 5b56d9fa0e8bd6e409ed188db38a692c, type: 3}
+  bulletPrefab: {fileID: 0}
+  fireRate: 3
+  damage: 10
+  range: 2.5
+  magSize: 0
+  spread: 0
+  type: Melee
+  prefab: {fileID: 4007854302254312738, guid: 401a271df184e8940bb56eeb83c39cc7, type: 3}
+  speed: 0
+  reloadTime: 3
+  speedReduction: 0
+  ammotype: 0
+  animationsOverride: {fileID: 22100000, guid: 5ed0f66acf35c4040a7de836bae5d4f8, type: 2}
